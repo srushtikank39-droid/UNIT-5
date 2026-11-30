@@ -1,0 +1,13 @@
+roll_number,subject_code,subject_name,semester,academic_year,marks_obtained,maximum_marks,credits
+STU001,CS101,Programming Fundamentals,5,2026-27,97.3,100,4
+STU001,CS102,Mathematics,5,2026-27,85.1,100,4
+STU001,CS103,Database Systems,5,2026-27,,100,3
+STU001,CS104,Computer Networks,5,2026-27,64.1,100,3
+STU001,CS105,  Mathematics ,5,2026-27,66.0,100,4
+STU002,CS101,Programming Fundamentals,4,2026-27,59.0,100,4
+STU002,CS102,Mathematics,4,2026-27,105.0,100,4
+STU002,CS103,Database Systems,4,2026-27,75.5,100,3
+ ,CS104,Computer Networks,4,2026-27,72.2,100,3
+STU002,CS105,Data Analytics,4,2026-27,81.9,100,4
+STU003,CS101,Programming Fundamentals,3,2026-27,33.7,100,4
+STU003,CS102,Mathematics,3,2026-27,25.5,100,4

@@ -1,0 +1,4 @@
+Highest average subject: Programming Fundamentals (71.9%).
+Top student in this dataset: Student 38 (STU038) with 94.9% average.
+Students below 50% average: 4.
+Mean attendance: 83.6%; students below 75%: 10.

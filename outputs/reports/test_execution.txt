@@ -1,0 +1,13 @@
+test_attendance_valid (test_analytics.AnalyticsTests.test_attendance_valid) ... ok
+test_cleaning_log (test_analytics.AnalyticsTests.test_cleaning_log) ... ok
+test_grade_distribution (test_analytics.AnalyticsTests.test_grade_distribution) ... ok
+test_marks_range (test_analytics.AnalyticsTests.test_marks_range) ... ok
+test_student_count_preserved (test_analytics.AnalyticsTests.test_student_count_preserved) ... ok
+test_student_ranking (test_analytics.AnalyticsTests.test_student_ranking) ... ok
+test_subject_aggregation (test_analytics.AnalyticsTests.test_subject_aggregation) ... ok
+test_summary_statistics (test_analytics.AnalyticsTests.test_summary_statistics) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK

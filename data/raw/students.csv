@@ -1,0 +1,41 @@
+roll_number,student_name,department,course,semester,academic_year,student_type
+STU001,Student 01,Computer Science,BSc CS,5,2026-27,Regular
+STU002,Student 02,Information Technology,BSc IT,4,2026-27,Regular
+STU003,Student 03,Electronics,BSc Electronics,3,2026-27,Regular
+STU004,Student 04,Computer Science,BSc CS,2,2026-27,Regular
+STU005,Student 05,Information Technology,BSc IT,6,2026-27,Regular
+STU006,Student 06,Electronics,BSc Electronics,3,2026-27,Regular
+STU007,Student 07,Computer Science,BSc CS,6,2026-27,Regular
+STU008,Student 08,Information Technology,BSc IT,1,2026-27,Scholarship
+STU009,Student 09,Electronics,BSc Electronics,5,2026-27,Regular
+STU010,Student 10,Computer Science,BSc CS,3,2026-27,Regular
+STU011,Student 11,Information Technology,BSc IT,4,2026-27,Regular
+STU012,Student 12,Electronics,BSc Electronics,3,2026-27,Regular
+STU013,Student 13,Computer Science,BSc CS,3,2026-27,Regular
+STU014,Student 14,Information Technology,BSc IT,4,2026-27,Regular
+STU015,Student 15,Electronics,BSc Electronics,6,2026-27,Regular
+STU016,Student 16,Computer Science,BSc CS,5,2026-27,Scholarship
+STU017,Student 17,Information Technology,BSc IT,3,2026-27,Regular
+STU018,Student 18,Electronics,BSc Electronics,5,2026-27,Regular
+STU019,Student 19,Computer Science,BSc CS,4,2026-27,Regular
+STU020,Student 20,Information Technology,BSc IT,6,2026-27,Regular
+STU021,Student 21,Electronics,BSc Electronics,3,2026-27,Regular
+STU022,Student 22,Computer Science,BSc CS,6,2026-27,Regular
+STU023,Student 23,Information Technology,BSc IT,5,2026-27,Regular
+STU024,Student 24,Electronics,BSc Electronics,4,2026-27,Scholarship
+STU025,Student 25,Computer Science,BSc CS,5,2026-27,Regular
+STU026,Student 26,Information Technology,BSc IT,5,2026-27,Regular
+STU027,Student 27,Electronics,BSc Electronics,4,2026-27,Regular
+STU028,Student 28,Computer Science,BSc CS,3,2026-27,Regular
+STU029,Student 29,Information Technology,BSc IT,1,2026-27,Regular
+STU030,Student 30,Electronics,BSc Electronics,5,2026-27,Regular
+STU031,Student 31,Computer Science,BSc CS,6,2026-27,Regular
+STU032,Student 32,Information Technology,BSc IT,5,2026-27,Scholarship
+STU033,Student 33,Electronics,BSc Electronics,6,2026-27,Regular
+STU034,Student 34,Computer Science,BSc CS,3,2026-27,Regular
+STU035,Student 35,Information Technology,BSc IT,2,2026-27,Regular
+STU036,Student 36,Electronics,BSc Electronics,5,2026-27,Regular
+STU037,Student 37,Computer Science,BSc CS,4,2026-27,Regular
+STU038,Student 38,Information Technology,BSc IT,1,2026-27,Regular
+STU039,Student 39,Electronics,BSc Electronics,3,2026-27,Regular
+STU040,Student 40,Computer Science,BSc CS,3,2026-27,Scholarship

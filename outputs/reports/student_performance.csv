@@ -1,0 +1,41 @@
+roll_number,student_name,department,average_marks,subjects_attempted
+STU038,Student 38,Information Technology,94.86,5
+STU014,Student 14,Information Technology,90.02000000000001,5
+STU004,Student 04,Computer Science,87.62,5
+STU021,Student 21,Electronics,83.86,5
+STU033,Student 33,Electronics,83.26,5
+STU009,Student 09,Electronics,81.72,5
+STU017,Student 17,Information Technology,81.47999999999999,5
+STU032,Student 32,Information Technology,81.12,5
+STU007,Student 07,Computer Science,81.02000000000001,5
+STU034,Student 34,Computer Science,80.2,5
+STU018,Student 18,Electronics,78.02000000000001,5
+STU006,Student 06,Electronics,77.4,5
+STU027,Student 27,Electronics,76.88,5
+STU026,Student 26,Information Technology,76.8,5
+STU039,Student 39,Electronics,75.75999999999999,5
+STU022,Student 22,Computer Science,74.66,5
+STU010,Student 10,Computer Science,73.3,5
+STU001,Student 01,Computer Science,72.32000000000001,5
+STU040,Student 40,Computer Science,71.8,5
+STU012,Student 12,Electronics,71.08,5
+STU029,Student 29,Information Technology,70.88,5
+STU031,Student 31,Computer Science,70.1,5
+STU030,Student 30,Electronics,69.66,5
+STU019,Student 19,Computer Science,69.64,5
+STU036,Student 36,Electronics,68.36,5
+STU002,Student 02,Information Technology,67.5,5
+STU035,Student 35,Information Technology,66.25999999999999,5
+STU023,Student 23,Information Technology,64.1,5
+STU025,Student 25,Computer Science,63.739999999999995,5
+STU011,Student 11,Information Technology,63.660000000000004,5
+STU016,Student 16,Computer Science,63.4,5
+STU008,Student 08,Information Technology,61.48,5
+STU005,Student 05,Information Technology,61.06,5
+STU037,Student 37,Computer Science,58.92,5
+STU020,Student 20,Information Technology,58.52,5
+STU015,Student 15,Electronics,53.379999999999995,5
+STU028,Student 28,Computer Science,44.160000000000004,5
+STU024,Student 24,Electronics,37.9,5
+STU013,Student 13,Computer Science,32.88,5
+STU003,Student 03,Electronics,27.619999999999997,5

@@ -1,0 +1,8 @@
+students: removed 0 duplicate row(s)
+marks: removed 0 duplicate row(s)
+attendance: removed 0 duplicate row(s)
+marks: removed 0 row(s) with missing/out-of-range marks
+attendance: removed 0 row(s) with invalid counts
+students: removed 0 row(s) with missing identifiers/names
+marks: removed 0 row(s) without a matching student
+attendance: removed 0 row(s) without a matching student
